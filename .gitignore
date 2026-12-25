@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 打包产物（可由 package_skill.py 重新生成）
+dist/
+
+# WorkBuddy 本地工作记录
+.workbuddy/
+
+# 编辑器与系统临时文件
+*.swp
+*.tmp
+*.log
